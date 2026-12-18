@@ -1,0 +1,768 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* Navbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 50px;
+    background-color: #171717;
+    color: white;
+}
+
+.logo {
+    font-size: 26px;
+    color: #ffffff;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links li {
+    cursor: pointer;
+}
+
+.nav-links a {
+    color: #d1d1d1;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+.login-btn {
+    padding: 10px 22px;
+    background-color: white;
+    color: #171717;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+
+
+/* Home Page */
+
+.home {
+    min-height: 90vh;
+}
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #f1f5f9;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #171717;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #64748b;
+    max-width: 600px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.explore-btn {
+    background-color: #171717;
+    color: white;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.explore-btn:hover {
+    background-color: #333333;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 18px 20px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .services {
+        padding: 40px 20px;
+    }
+
+    .service-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}
+
+
+/* Services Section */
+
+.services {
+    padding: 60px 50px;
+    text-align: center;
+    background-color: #f8fafc;
+}
+
+.services h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #171717;
+}
+
+.services-subtitle {
+    color: #64748b;
+    margin-bottom: 35px;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.service-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    text-align: left;
+    transition: transform 0.2s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-card h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+    color: #171717;
+}
+
+.service-card p {
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.service-card button {
+    background-color: #171717;
+    color: white;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.service-card button:hover {
+    background-color: #333333;
+}
+
+/* Responsive Services */
+
+@media (max-width: 768px) {
+    .service-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .services {
+        padding: 40px 20px;
+    }
+}
+
+.selected-btn {
+    background-color: #16a34a;
+    color: white;
+    border: none;
+}
+
+.selected-btn:hover {
+    background-color: #15803d;
+}
+
+.service-card button.selected-btn {
+    background-color: #16a34a;
+    color: white;
+    border: none;
+}
+
+.service-card button.selected-btn:hover {
+    background-color: #15803d;
+}
+
+/* service card */
+
+
+.service-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #e5e5e5;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.service-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.service-card h4 {
+    margin-bottom: 18px;
+}
+
+.book-btn {
+    background: #171717;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.book-btn:hover {
+    background: #333;
+}
+
+.selected-btn {
+    background: #198754;
+}
+
+/* booking page */
+
+.booking-page {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #e5e5e5;
+}
+
+.booking-page h2 {
+    margin-bottom: 25px;
+    color: #171717;
+}
+
+.booking-page h3 {
+    margin: 10px 0 25px;
+    color: #198754;
+}
+
+.booking-page form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.booking-page input,
+.booking-page textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.booking-page textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.booking-page button {
+    padding: 14px;
+    background: #171717;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.booking-page button:hover {
+    background: #333;
+}
+
+
+/* Login Page */
+
+.login-page {
+    max-width: 420px;
+    margin: 70px auto;
+    padding: 35px;
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.login-page h1 {
+    font-size: 28px;
+    color: #171717;
+    margin-bottom: 10px;
+}
+
+.login-page p {
+    color: #666666;
+    margin-bottom: 28px;
+}
+
+.login-page form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.login-page input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+.login-page input:focus {
+    border-color: #171717;
+}
+
+.login-page button {
+    width: 100%;
+    padding: 13px;
+    background: #171717;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-page button:hover {
+    background: #333333;
+}
+
+
+/* Register page role dropdown */
+.login-page form select {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #111111;
+    font-size: 16px;
+    cursor: pointer;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease;
+}
+
+.login-page form select:focus {
+    border-color: #111111;
+}
+
+.login-page form select option {
+    background-color: #ffffff;
+    color: #111111;
+}
+
+
+
+/* ==============================
+   MY BOOKINGS PAGE
+============================== */
+
+.my-bookings-page {
+    min-height: 100vh;
+    padding: 50px 8%;
+    background: #f1f4fa;
+    color: #171717;
+}
+
+.my-bookings-page h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #171717;
+}
+
+.my-bookings-subtitle {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.bookings-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.booking-card {
+    background: #ffffff;
+    border: 1px solid #dedede;
+    border-radius: 12px;
+    padding: 25px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.booking-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+}
+
+.booking-card h3 {
+    font-size: 21px;
+    margin-bottom: 18px;
+    color: #171717;
+}
+
+.booking-card p {
+    color: #555;
+    font-size: 14px;
+    margin: 12px 0;
+    line-height: 1.6;
+}
+
+.booking-card p strong {
+    color: #171717;
+}
+
+.booking-status {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+    background: #171717;
+    color: #ffffff;
+    margin-top: 5px;
+}
+
+.status-pending {
+    background: #eeeeee;
+    color: #171717;
+    border: 1px solid #cccccc;
+}
+
+.status-accepted {
+    background: #333333;
+    color: #ffffff;
+}
+
+.status-completed {
+    background: #ffffff;
+    color: #171717;
+    border: 1px solid #171717;
+}
+
+.status-cancelled,
+.status-rejected {
+    background: #777777;
+    color: #ffffff;
+}
+
+.cancel-booking-btn {
+    margin-top: 18px;
+    padding: 11px 20px;
+    background: #171717;
+    color: #ffffff;
+    border: 1px solid #171717;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.cancel-booking-btn:hover {
+    background: #ffffff;
+    color: #171717;
+}
+
+.cancel-booking-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.no-bookings {
+    color: #666;
+    padding: 30px 0;
+    font-size: 16px;
+}
+
+@media (max-width: 600px) {
+    .my-bookings-page {
+        padding: 35px 5%;
+    }
+
+    .my-bookings-page h2 {
+        font-size: 26px;
+    }
+
+    .booking-card {
+        padding: 20px;
+    }
+}
+
+/*  my services  */
+
+.my-services {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 24px;
+    color: #111;
+}
+
+.my-services h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.my-services > p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.my-services h2 {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.my-services .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+}
+
+.my-services .service-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.my-services .service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.09);
+}
+
+.my-services .service-card h3 {
+    font-size: 21px;
+    margin: 0 0 12px;
+    color: #111;
+}
+
+.my-services .service-card p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 8px 0;
+}
+
+.my-services .service-card p:last-child {
+    color: #111;
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    .my-services {
+        margin: 30px auto;
+        padding: 0 16px;
+    }
+
+    .my-services h1 {
+        font-size: 26px;
+    }
+}
+
+
+
+.my-services .delete-btn {
+    margin-top: 15px;
+    padding: 9px 18px;
+    background: #fff;
+    color: #111;
+    border: 1px solid #111;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.my-services .delete-btn:hover {
+    background: #111;
+    color: #fff;
+}
+
+.my-services .delete-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* Edit Button */
+.my-services .service-card button:not(.delete-btn) {
+    margin-top: 12px;
+    margin-right: 8px;
+    padding: 9px 18px;
+    background: #111;
+    color: #fff;
+    border: 1px solid #111;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.my-services .service-card button:not(.delete-btn):hover {
+    background: #fff;
+    color: #111;
+}
+
+/* Edit Form */
+.my-services .edit-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.my-services .edit-form h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+    color: #111;
+}
+
+.my-services .edit-form input,
+.my-services .edit-form textarea,
+.my-services .edit-form select {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    background: #fff;
+    color: #111;
+    font-size: 14px;
+    font-family: inherit;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.my-services .edit-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.my-services .edit-form input:focus,
+.my-services .edit-form textarea:focus,
+.my-services .edit-form select:focus {
+    border-color: #111;
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.08);
+}
+
+/* Save Changes Button */
+.my-services .edit-form button:first-of-type {
+    background: #111;
+    color: #fff;
+}
+
+/* Cancel Button */
+.my-services .edit-form button:last-of-type {
+    background: #fff;
+    color: #111;
+    border: 1px solid #111;
+}
+
+.my-services .edit-form button:hover {
+    opacity: 0.8;
+}
